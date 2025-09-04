@@ -1,58 +1,528 @@
-PS C:\Users\Pisces_Zhang\source\repos\AssemMachine> tree /f /a
-列出資料夾 PATH
-磁碟區序號為 3678-14A9
-C:.
-    1.frc
-    1.pts
-    1.pts.bak
-    AssemMachine.fg
-    AssemMachine.fg.bak
-    AssemMachine.obj
-    AssemMachine.pf
-    AssemMachine.prgfg
-    AssemMachine.sprj
-    AssemMachine.sprj.bak
-    AssemMachine.vis
-    AssemMachine.wsp
-    AssemMachine1.objfg
-    AssemMachine1.prgfg
-    AssemMachine2.objfg
-    AssemMachine2.prgfg
-    AXM25.pts
-    AXM25.pts.bak
-    CARLO.pts
-    CARLO.pts.bak
-    command.txt
-    DigitalTwin.obj
-    DigitalTwin.prg
-    DigitalTwin.prg.bak
-    ELLINGTON.pts
-    ELLINGTON.pts.bak
-    ForceMethods.obj
-    ForceMethods.prg
-    ForceMethods.prg.bak
-    ForceTest.obj
-    ForceTest.prg
-    FRONTIER.pts
-    FRONTIER.pts.bak
-    FRONTIER.txt
-    IOLabels.dat
-    Main.obj
-    Main.prg
-    Main.prg.bak
-    NewAssembly.prgfg
-    NewAssembly.sprj.bak
-    PathCheck.obj
-    PathCheck.prg
-    PathCheck.prg.bak
-    PositionFile.obj
-    PositionFile.prg
-    PositionFile.prg.bak
-    robot1.pts
-    robot2.pts
-    STERLING.pts
-    STERLING.pts.bak
-    Test.txt
-    UserErrors.dat
-
-子資料夾不存在
+        new file:   SharedLibraries/AdvMotProject/AdvMotProject.csproj
+        new file:   SharedLibraries/AdvMotProject/ErrorMsg.cs
+        new file:   SharedLibraries/AdvMotProject/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/RobotMath/BasicAlgorithm.cs
+        new file:   SharedLibraries/RobotMath/DistanceReference.cs
+        new file:   SharedLibraries/RobotMath/ImagePos.cs
+        new file:   SharedLibraries/RobotMath/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/RobotMath/RobotMath.csproj
+        new file:   SharedLibraries/RobotMath/RobotMotionMath.cs
+        new file:   SharedLibraries/RobotMath/RobotPositionBase.cs
+        new file:   SharedLibraries/RobotMath/Vector2.cs
+        new file:   SharedLibraries/RobotMath/Vector3.cs
+        new file:   SharedLibraries/RobotMath/packages.config
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IOCard/IOCard.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IOCard/IOCard_EtherCAT.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IOCard/RealIOCard.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IOCard/VirtualIOCard.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IOCardCollection.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IOControl.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IOTable.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/InputLabel.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/InputLabel.resx
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/IoControl.csproj
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/OutputButton.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/OutputButton.resx
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/OutputCheckBox.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/OutputCheckBox.resx
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/VirtualIO/VirtualDioForm.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/VirtualIO/VirtualDioForm.resx
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/VirtualIO/VirtualDioModel.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/VirtualIO/VirtualPresenter.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/VirtualIO/VirtualViewer.cs
+        new file:   SharedLibraries/mtd-share-lib-iocontrol/app.config
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/Gantry.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotionCard.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotorConfig.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotorControl.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotorControl.csproj
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotorModule.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotorSetting.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotorSetting.resx
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MotorUI.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MototControlForm.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/MototControlForm.resx
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/Program.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/SingleMotor/SingleAxisMotor.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/SingleMotor/SingleAxisMotor.resx
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/SingleMotor/SingleAxisMotorTeachPoint.cs
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/SingleMotor/SingleAxisMotorTeachPoint.resx
+        new file:   SharedLibraries/mtd-share-lib-motorcontrol/app.config
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AlignmentCalculation.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AlignmentModel/CameraOnRobotLookDownAlignment.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AlignmentModel/ECalCompensationResult.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AlignmentModel/FixCameraLookDownAlignment.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AlignmentModel/FixCameraLookUpAlignment.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AlignmentModel/FixCameraLookUpWithCameraOnRobotLookDown.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AlignmentModel/FixCameraLookUpWithFixCameraLookDown.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/AutoInitial/AutoInitialAlignment.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/CalibrationLocateDots.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/CameraOnRobotLookDnCalibUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/CameraOnRobotLookDnCalibUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCCD_LookDnRobot.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCCD_LookDnRobot.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCCD_LookUpRobot.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCCD_LookUpRobot.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCcdLookDnCalibUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCcdLookDnCalibUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCcdLookDnCalibrationTest.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCcdLookDnCalibrationTest.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCcdLookUpCalibUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/FixedCcdLookUpCalibUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/InputToolOffsetForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/InputToolOffsetForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/InverseLShapeVectorGroup.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/RobotDotsLocation.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/TestCameraOnRobotLookDnCalibUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/TestCameraOnRobotLookDnCalibUI.resx        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/TestFixedCcdLookDnCalibUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/TestFixedCcdLookDnCalibUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/TestFixedCcdLookUpCalibUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/TestFixedCcdLookUpCalibUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/ToolOffsetUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/ToolOffsetUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/Calibration/VisionConfig.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/CameraToRobotPosition.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/GoldenPosition.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/GoldenPositionUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/GoldenPositionUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Alignment/TableMotionMath.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/App.config
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/MtdAlignment-README.docx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/MtdAlignment.csproj
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Test/FixCameraLookUpWithFixCameraLookDownTestForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/Test/FixCameraLookUpWithFixCameraLookDownTestForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/packages.config
+        new file:   SharedLibraries/mtd-share-lib-mtdalignment/pingme.txt
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/BarcodeReader.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/KeyenceSR2000Control.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/KeyenceSR2000Control.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/KeyenceSR2000_Ethernet.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/KeyenceSR700.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/KeyenceSR700Control.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/KeyenceSR700Control.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/Keyence_SR_SDK/KeyenceImageForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/Keyence_SR_SDK/KeyenceImageForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/Keyence_SR_SDK/Keyence_SR_SDK_BarcodeReader.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/Keyence_SR_SDK/Keyence_SR_SDK_Control.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/BarcodeReader/Keyence_SR_SDK/Keyence_SR_SDK_Control.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/ColorLight.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Conveyor.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/Cylinder.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/Cylinder2In1Out.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/Cylinder2In2Out.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/Cylinder4In2Out.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/CylinderControl.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/CylinderControl.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/CylinderFactory.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Cylinder/CylinderGroup.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/FailRegion.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/FitbitLog.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/ForceSensor/Aobateer.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/ForceSensor/ForceSensorControl.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/ForceSensor/ForceSensorControl.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/IO_Component.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/MtdComponent.csproj
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/Nozzle.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/Nozzle1In2Out.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/Nozzle2In2Out.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/Nozzle2In4Out.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/NozzleControl.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/NozzleControl.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/NozzleFactory.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Nozzle/NozzleGroup.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/PressureSensor/PressureSensor.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/PressureSensor/PressureSensor1In.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/PressureSensor/PressureSensor2In.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/PressureSensor/PressureSensor4In.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/PressureSensor/PressureSensorFactory.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/PressureSensor/PressureSensorLabel.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/PressureSensor/PressureSensorLabel.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/RS232.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/RS232/OT_N5P.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/RS232/RS232.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/RS232/RS232Control.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/RS232/RS232Control.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/RobotIO.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/SafetySensor.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcomponent/pingme.txt
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/App.config
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/AutoInitial/AutoInitialCCD.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/AutoInitial/AutoInitialImgeProcess.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeInspectForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeInspectForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeInspectUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeInspectUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeReaderForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeReaderForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeReaderUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/1D_BarcodeReaderUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/Inspect1D_BarcodeParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/Inspect1D_BarcodeParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/Inspect_1DBarcode.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/Read1D_Barcode.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/Read1D_BarcodeParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/1D_Barcode/Read1D_BarcodeParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Alignment/AlignmentFeature.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/BasicImgParameters.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/BasicImgProcess.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/BrightParticleCenter/BrightParticleCenterFinder.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/BrightParticleCenter/BrightParticleCenterFinderForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/BrightParticleCenter/BrightParticleCenterFinderForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/BrightParticleCenter/ImgProcessBrightParticleCenter.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/BrightParticleCenter/ImgProcessBrightParticleCenter.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Brightness/BeightnessSettingForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Brightness/BeightnessSettingForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Brightness/BrightnessAdjust.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Brightness/ImgProcessBCG_UI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Brightness/ImgProcessBCG_UI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ContourAnalysis/ContourAnalysis.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ContourAnalysis/ContourAnalysisForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ContourAnalysis/ContourAnalysisForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ContourAnalysis/ContourAnalysisParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ContourAnalysis/ContourAnalysisParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ContourAnalysis/ContourAnalysisUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ContourAnalysis/ContourAnalysisUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DataMatrix/DataMatrixReader.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DataMatrix/DataMatrixReaderForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DataMatrix/DataMatrixReaderForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DataMatrix/DataMatrixReaderParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DataMatrix/DataMatrixReaderParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DataMatrix/DataMatrixReaderUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DataMatrix/DataMatrixReaderUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DefectInspection/GoldenTemplateComparison.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DefectInspection/GoldenTemplateComparisonForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DefectInspection/GoldenTemplateComparisonForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DefectInspection/GoldenTemplateComparisonUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DefectInspection/GoldenTemplateComparisonUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DefectInspection/GoldenTemplateParamterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/DefectInspection/GoldenTemplateParamterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/AdvancedEdgeDetector.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/AdvancedEdgeDetectorParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/AdvancedEdgeDetectorParameterUI.resx        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/EdgeDetectorForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/EdgeDetectorForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/EdgeDetectorUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/EdgeDetectorUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/SimpleEdgeDetector.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/SimpleEdgeDetectorParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/EdgeDetector/SimpleEdgeDetectorParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindCircularEdge/CircularEdgeFinder.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindCircularEdge/CircularEdgeFinderForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindCircularEdge/CircularEdgeFinderForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindCircularEdge/CircularEdgeParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindCircularEdge/CircularEdgeParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindCircularEdge/ImgProcessCircularEdge.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindCircularEdge/ImgProcessCircularEdge.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/GetLineEndPoint.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/GetLineStartPoint.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/ImgProcessLineEdge.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/ImgProcessLineEdge.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/LineEdgeFinder.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/LineEdgeFinderForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/LineEdgeFinderForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/LineEdgeParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/FindLineEdge/LineEdgeParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Frame/RefFrameControl.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Frame/RefFrameControl.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Frame/ReferenceFrame.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GeometricEdgePatternMatch/GeometricEdgeBasedPatternMatcherForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GeometricEdgePatternMatch/GeometricEdgeBasedPatternMatcherForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GeometricEdgePatternMatch/GeometricEdgePatternMatchParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GeometricEdgePatternMatch/GeometricEdgePatternMatchParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GeometricEdgePatternMatch/GeometricEdgePatternMatcher.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GeometricEdgePatternMatch/ImgProcessGeometricEdgePatternMatch.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GeometricEdgePatternMatch/ImgProcessGeometricEdgePatternMatch.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayLookupTable/GrayLookupTable.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayLookupTable/GrayLookupTableForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayLookupTable/GrayLookupTableForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayLookupTable/ImgProcessGrayLookupTable.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayLookupTable/ImgProcessGrayLookupTable.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayMorthology/GrayMorthology.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayMorthology/GrayMorthologyForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayMorthology/GrayMorthologyForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayMorthology/ImgProcessGrayMorthology.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/GrayMorthology/ImgProcessGrayMorthology.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/HistogramCal/HistogramCal.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/HistogramCal/HistogramCalSettingForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/HistogramCal/HistogramCalSettingForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/HistogramCal/ImgProcessHistogramCal.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/HistogramCal/ImgProcessHistogramCal.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ImageConfirmWindow.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ImageConfirmWindow.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/LinesCombination/DistanceOfTwoParallelLines.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/LocationFromLineCircle/GetAngle.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/LocationFromLineCircle/GetIntersection.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/LocationFromLineCircle/PerpendicularLine.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Morthology/ImgProcessMorthology.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Morthology/ImgProcessMorthology.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Morthology/Morthology.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Morthology/MorthologyForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Morthology/MorthologyForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/MultiPatternMatch/ImgProcessMultiPatternMatch.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/MultiPatternMatch/ImgProcessMultiPatternMatch.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/MultiPatternMatch/MultiPatternMatch.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/MultiPatternMatch/MultiPatternMatcherForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/MultiPatternMatch/MultiPatternMatcherForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/OCR/ImgProcessOCRReader.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/OCR/ImgProcessOCRReader.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/OCR/OCRReader.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/OCR/OCRReaderForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/OCR/OCRReaderForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleAnalysis/ImgProcessParticleAnalysis.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleAnalysis/ImgProcessParticleAnalysis.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleAnalysis/ParticleAnalysis.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleAnalysis/ParticleAnalysisForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleAnalysis/ParticleAnalysisForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleFilter/ImgProcessParticleFilter.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleFilter/ImgProcessParticleFilter.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleFilter/ParticleFilter.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleFilter/ParticleFilterForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ParticleFilter/ParticleFilterForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PatternMatch/ImgProcessPatternMatch.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PatternMatch/ImgProcessPatternMatch.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PatternMatch/PatternMatchParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PatternMatch/PatternMatchParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PatternMatch/PatternMatcher.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PatternMatch/PatternMatcherForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PatternMatch/PatternMatcherForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PointsCombination/CenterOfPoints.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PointsCombination/DistanceOfTwoPoints.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PointsCombination/EllipseFit.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PointsCombination/GetPoint.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PointsCombination/GetRotatedRectangleContourFromFourCorners.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PointsCombination/LineBuiltByMultiPoints.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/PointsCombination/LineBuiltByTwoPoints.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/QRCode/QRReaderParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/QRCode/QRReaderParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/QRCode/QRReaderUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/QRCode/QRReaderUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/QRCode/QrCodeReader.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/QRCode/QrCodeReaderSettingForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/QRCode/QrCodeReaderSettingForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Quantify/ImgProcessQuantify.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Quantify/ImgProcessQuantify.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Quantify/Quantify.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Quantify/QuantifyForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Quantify/QuantifyForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Quantify/QuantifyParameterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Quantify/QuantifyParameterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Rotate/ImageRotation.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Rotate/ImageRotationSettingForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Rotate/ImageRotationSettingForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Rotate/ImgProcessRotation.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Rotate/ImgProcessRotation.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/SharedMultiPatternMatch/ImgProcessSharedMultiPatternMatch.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/SharedMultiPatternMatch/ImgProcessSharedMultiPatternMatch.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/SharedMultiPatternMatch/SharedMultiPatternMatch.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/SharedMultiPatternMatch/SharedMultiPatternMatcherForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/SharedMultiPatternMatch/SharedMultiPatternMatcherForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Threshold/ImgProcessThreshold.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Threshold/ImgProcessThreshold.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Threshold/Threshold.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Threshold/ThresholdForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Threshold/ThresholdForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/Utilities.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/VarCalculation/ImgProcessVarCalculation.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/VarCalculation/ImgProcessVarCalculation.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/VarCalculation/VarCalculationForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/VarCalculation/VarCalculationForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/VarCalculation/VarCalculator.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/VarCalculation/VarCalculatorFor2.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/BasicFunctions/ZBarFunction.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CCD/CameraBase.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CCD/CameraFunction_UI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CCD/HikCamera.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CCD/PylonCamera_V61.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CCD/PylonCamera_V62.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CCD/VirtualCamera.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CCD_Light_Modual.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CcdBasicFunctionUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CcdBasicFunctionUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CcdExpTimeUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/CcdExpTimeUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/Light/LightController.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/Light/LightControllerList.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/Light/NaroLightController.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/Light/OPTController.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/Light/OPTControllerAPI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/Light/VirtualLightController.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/LightIntensityUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CCD_Light/LightIntensityUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/CombinationUse/TryGroup.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Component.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/MsgAnalysis.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/MtdCV-README.docx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/MtdCV.csproj
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/NIViewer/NIViewer.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/NIViewer/NIViewer.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/ProcessSessionBuilder/InputConstructorDataForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/ProcessSessionBuilder/InputConstructorDataForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/ProcessSessionBuilder/InputConstructorDataForm_ArrayInput.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/ProcessSessionBuilder/InputConstructorDataForm_ArrayInput.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/ProcessSessionBuilder/ProcessSessionBuilder.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/ProcessSessionBuilder/ProcessSessionBuilderUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/ProcessSessionBuilder/ProcessSessionBuilderUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-back.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-expand.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-grab.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-link.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-live.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-open.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-out.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-pause.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-save.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-snap.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-stop.png
+        new file:   SharedLibraries/mtd-share-lib-mtdcv/Resources/icon-viewer-view.png
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/App.config"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/ErrorHandle/AlarmState.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/ErrorHandle/ErrMsg.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/ErrorHandle/ErrMsg.resx"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/ErrorHandle/ErrorTable.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/MachineLamp/MachineLamp.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/MtdEquipmentBase.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/MtdFormBase.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/MtdFormBase.resx"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/MtdFramework.csproj"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/PhysicalButton/PhysicalButton.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/Properties/AssemblyInfo.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/Properties/Resources.resx"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/Properties/Settings.settings"        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/SystemStateCheck/SystemChcek.cs"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/.nomedia"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/Basic-Lock-icon32.png"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/Basic-Unlock-icon32.png"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/Home-icon32.png"        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/MTD Logo s1.png"        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/Media-Controls-Force-Play-icon48.png"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/Media-Controls-Pause-icon48.png"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/Media-Controls-Play-icon48.png"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/Media-Controls-Stop-icon48.png"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/iconResource/share.png"
+        new file:   "SharedLibraries/mtd-share-lib-mtdframework - \350\244\207\350\243\275/pingme.txt"
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/App.config
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/ErrorHandle/AlarmState.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/ErrorHandle/ErrMsg.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/ErrorHandle/ErrMsg.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/ErrorHandle/ErrorTable.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/MachineLamp/MachineLamp.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/MtdEquipmentBase.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/MtdFormBase.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/MtdFormBase.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/MtdFramework.csproj
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/PhysicalButton/PhysicalButton.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/SystemStateCheck/SystemChcek.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/.nomedia
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/Basic-Lock-icon32.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/Basic-Unlock-icon32.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/Home-icon32.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/MTD Logo s1.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/Media-Controls-Force-Play-icon48.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/Media-Controls-Pause-icon48.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/Media-Controls-Play-icon48.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/Media-Controls-Stop-icon48.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/iconResource/share.png
+        new file:   SharedLibraries/mtd-share-lib-mtdframework/pingme.txt
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Athority/PassWordCheck.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Athority/PassWordCheck.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/AutoInitial/AutoInit.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/BasicForm/AuthorityForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/BasicForm/AuthorityForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/BasicForm/InputBox.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/BasicForm/InputBox.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/BasicForm/PasswordForm.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/BasicForm/PasswordForm.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/CPK/CalculationCPK_PPK.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/CPK/CalculationCPK_UI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/CPK/CalculationCPK_UI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/ConfigBase.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Coordinates.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/DataProcessing/CTcounter.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/DataProcessing/ProductNumberCounter.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/DateDayNight.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/ErrorInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/ExceptionLog.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/IniCommon.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/InvokeAction.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Judge/Judge.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Judge/ReadConditionsFile.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/MathMethods/MathCalculation.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Message/FloatingMessage.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Message/FloatingMessage.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/MessageLog.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/MtdInterface/IDIO.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/MtdInterface/IRobot.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/MtdLibrary.csproj
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/TimeoutCnt.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdlibrary/app.config
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/App.config
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/Base/ThreadStateMachine.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/Base/ThreadStepRun.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/Base/ThreadStepRunUI.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/Base/ThreadStepRunUI.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/MtdStateMachine.csproj
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-mtdstatemachine/Properties/Settings.settings
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/EpsonRCCode/Main.prg
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/App.config
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/Program.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/Properties/Resources.resx
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/Properties/Settings.settings        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/RobotPathCreator.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/RobotUITest.csproj
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/RobotUI_Example.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUITest/RobotUI_Example.resx
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/AutoInital/AutoInitailRobot.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/AutoInitial/AutoInitialRobot.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/EpsonRobot.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/FTP/FtpExtension.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/FTP/FtpWebRequest.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/NachiRobot.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/Properties/AssemblyInfo.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotPositionAdjusterUI.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotPositionAdjusterUI.resx
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotPositionTuner.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotPositionTunerUI.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotPositionTunerUI.resx        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotUIControl.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotUIControl.resx
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RobotUiLibrary.csproj
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RoutePlanner/PointNodeCreator.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RoutePlanner/RobotPathManager.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/RoutePlanner/RoutePlanner.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/TcpIPCommunication.cs
+        new file:   SharedLibraries/mtd-share-lib-robotuilibrary/RobotUiLibrary/RobotUiLibrary/packages.config
+        new file:   TY_AXM25_DOE/AXM25Machine.cs
+        new file:   TY_AXM25_DOE/App.config
+        new file:   TY_AXM25_DOE/AutoProcess/StateMachine/StateMachine_Clamp.cs
+        new file:   TY_AXM25_DOE/AutoProcess/StateMachine/StateMachine_Robot.cs
+        new file:   TY_AXM25_DOE/AutoProcess/ThreadCommunicationControl.cs
+        new file:   TY_AXM25_DOE/AutoProcess/ThreadCommunicationControl.resx
+        new file:   TY_AXM25_DOE/AutoProcess/ThreadCommunicationVar.cs
+        new file:   TY_AXM25_DOE/IO/MachineComponent.cs
+        new file:   TY_AXM25_DOE/MachineConfig/MachineConfig.cs
+        new file:   TY_AXM25_DOE/Program.cs
+        new file:   TY_AXM25_DOE/Properties/AssemblyInfo.cs
+        new file:   TY_AXM25_DOE/Properties/Resources.resx
+        new file:   TY_AXM25_DOE/Properties/Settings.settings
+        new file:   TY_AXM25_DOE/Resources/Language/TY_AXM25Form.zh-TW.resx
+        new file:   TY_AXM25_DOE/TY_AXM25Form.cs
+        new file:   TY_AXM25_DOE/TY_AXM25Form.resx
+        new file:   TY_AXM25_DOE/TY_AXM25_DOE.csproj
