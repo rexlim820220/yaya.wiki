@@ -97,3 +97,28 @@
 ### C#_控件部屬_輸入(InputLB_)
 
 <img width="1973" height="718" alt="image" src="https://github.com/user-attachments/assets/10971464-7052-48bc-9219-b96ec2d36911" />
+
+
+```
+D:\TY_AXM25_DOE_PARA
+├─Para
+│  ├─Components
+│  ├─Components_Real
+│  ├─ImageProcessSession
+│  ├─ImgPattern
+│  │  ├─Inspect
+│  │  ├─Inspect2
+│  │  ├─LabelA
+│  │  ├─LabelB
+│  │  ├─LookUpA
+│  │  └─LookUpB
+│  └─PointPosition
+│      └─Backup
+│          └─PointPosition_AXM
+└─RawData
+    ├─BigDataTestLog
+    ├─Log
+    │  └─2025-09
+    ├─TestLog
+    └─TestResult
+```
